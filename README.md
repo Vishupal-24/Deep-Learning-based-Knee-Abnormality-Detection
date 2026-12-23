@@ -102,7 +102,7 @@ Each finding receives an independent score. Multiple abnormalities may be predic
 
 ## System Pipeline
 
-![Overall system architecture](figure-04-system-architecture.png)
+![Overall system architecture](images/figure-04-system-architecture.png)
 
 *Figure 1. Overall system architecture showing the four major modules of the project.*
 
@@ -183,7 +183,7 @@ Some competition scans use compressed transfer syntaxes, including JPEG Lossless
 
 ## 2. Weak Supervision and Label Refinement
 
-![Weak supervision and label construction](figure-05-label-construction.png)
+![Weak supervision and label construction](images/figure-05-label-construction.png)
 
 *Figure 2. Report-derived label construction, screening and teacher-assisted refinement.*
 
@@ -243,7 +243,7 @@ The auxiliary report-code head is used during training and removed from the depl
 
 ## 3. Model Architecture
 
-![Model architecture](figure-06-model-architecture.png)
+![Model architecture](images/figure-06-model-architecture.png)
 
 *Figure 3. Multi-series CNN–Transformer model architecture used in the project.*
 
@@ -255,7 +255,7 @@ A conventional 2D image backbone expects three input channels. Instead of using 
 
 This provides limited through-plane context while retaining compatibility with pretrained 2D image encoders.
 
-![Three-slice 2.5D MRI input illustration](figure-2.5d-mri-input-reference.png)
+![Three-slice 2.5D MRI input illustration](images/figure-2.5d-mri-input-reference.png)
 
 *Reference illustration: three adjacent sagittal slices are combined as a three-channel input. This image is from a separate Kaggle competition write-up and is included only to illustrate the general 2.5D input concept. Its additional depth-attention and OA-coupling panels are not claimed as components of Group 28's implementation.*
 
@@ -360,7 +360,7 @@ The 58 expert-labelled studies are excluded from training and retained for exper
 
 ## 5. Ensemble and Inference
 
-![Inference and submission workflow](figure-07-inference-submission.png)
+![Inference and submission workflow](images/figure-07-inference-submission.png)
 
 *Figure 4. Test-time inference and submission-generation workflow.*
 
@@ -400,7 +400,7 @@ The final output contains one row per test study and 12 prediction columns.
 
 ## Results
 
-![Per-finding results](figure-13-per-finding-results.png)
+![Per-finding results](images/figure-13-per-finding-results.png)
 
 *Figure 5. Per-finding performance comparison reported in the project report.*
 
@@ -467,7 +467,7 @@ The 58-study expert set is small, and several findings have very few positive ex
 
 ## Repository Structure
 
-> **Figure assets:** The six PNG files referenced in this README are stored in the repository root alongside `README.md`; no separate image directory is required.
+> **Figure assets:** All six PNG figures are stored in the `images/` directory. The Markdown below references them using relative paths, so GitHub will render them when the complete repository structure is uploaded.
 
 The repository contains the team's Kaggle notebooks and experiment variants. Notebook filenames reflect their development history; the following is a functional guide rather than a strict execution order.
 
